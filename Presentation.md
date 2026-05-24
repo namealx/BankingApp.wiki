@@ -2,7 +2,7 @@
 
 ## Ссылка на презентацию проекта
 
-📊 **[BankingApp — Презентация проекта на Google Слайдах](https://docs.google.com/presentation/d/your-presentation-id/edit?usp=sharing)**
+📊 **[BankingApp — Презентация проекта 
 
 *(Замените идентификатор в ссылке на реальный URL вашей командной презентации перед демонстрацией).*
 
