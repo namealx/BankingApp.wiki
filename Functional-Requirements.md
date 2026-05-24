@@ -16,6 +16,8 @@
 
 ## Use Case Диаграмма
 ![Use Case](https://raw.githubusercontent.com/namealx/BankingApp/main/assets/diagrams/use_case.png)
+<img width="514" height="1280" alt="photo_2026-05-24_23-21-15" src="https://github.com/user-attachments/assets/abb099ee-84eb-49f3-9060-3ac95f9a982d" />
+
 
 ---
 
