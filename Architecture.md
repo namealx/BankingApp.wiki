@@ -11,11 +11,10 @@ BankingApp построен по паттерну **Model-View-ViewModel (MVVM)*
 ## UML Диаграммы архитектуры
 
 ### Диаграмма пакетов (Package Diagram)
-![Package Diagram](https://raw.githubusercontent.com/namealx/BankingApp/main/assets/diagrams/package_diagram.png)
+<img width="863" height="594" alt="image" src="https://github.com/user-attachments/assets/c0d8646b-41cc-4ec3-a9ec-73b72e26f442" />
 
 ### Диаграмма развертывания (Deployment Diagram)
-![Deployment Diagram](https://raw.githubusercontent.com/namealx/BankingApp/main/assets/diagrams/deployment_diagram.png)
-
+<img width="853" height="150" alt="image" src="https://github.com/user-attachments/assets/631d1f46-9411-459b-a99a-61a7e34567d2" />
 ---
 
 ## Структура каталогов проекта (Tree)
