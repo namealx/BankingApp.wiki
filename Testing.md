@@ -1,7 +1,5 @@
----
 
 ### 7. Файл `Testing.md` (Для задачи #30)
-```markdown
 # Testing
 
 Тестирование BankingApp выполняется с помощью фреймворка **XCTest** (Xcode 26.5). Проект содержит два таргета: `BankingAppTests` (Unit-тесты) и `BankingAppUITests` (UI-тесты).
