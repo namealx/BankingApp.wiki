@@ -20,15 +20,4 @@ BankingApp построен по паттерну **Model-View-ViewModel (MVVM)*
 
 ## Структура каталогов проекта (Tree)
 
-── BankingApp/
-│   ├── App/
-│   │   └── BankingAppApp.swift
-│   ├── Presentation/
-│   │   ├── Auth/ (LoginView.swift)
-│   │   └── Accounts/ (AccountsView.swift)
-│   ├── ViewModels/
-│   │   └── AuthViewModel.swift
-│   ├── Models/
-│   │   └── User.swift
-│   └── Services/
-│       └── DatabaseManager.swift
+<img width="434" height="266" alt="image" src="https://github.com/user-attachments/assets/d6af0447-6eee-4ccf-b9a3-b6760d4926fc" />
