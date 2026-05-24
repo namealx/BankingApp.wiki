@@ -1,5 +1,3 @@
-### 8. Файл `Presentation.md` (Для задачи #31)
-```markdown
 # Presentation
 
 ## Ссылка на презентацию проекта
