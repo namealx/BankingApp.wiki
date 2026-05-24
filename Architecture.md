@@ -4,20 +4,7 @@
 
 BankingApp построен по паттерну **Model-View-ViewModel (MVVM)**, рекомендованному Apple для приложений на SwiftUI. Паттерн обеспечивает чёткое разделение ответственности и реактивное обновление UI через механизм `@Observable`.
 ---
-┌─────────────────────────────────────────────────────────┐
-│                        VIEW                             │
-│          (SwiftUI Views — ContentView, LoginView…)      │
-└───────────────────┬─────────────────────────────────────┘
-│  bindings / actions
-┌───────────────────▼─────────────────────────────────────┐
-│                    VIEW MODEL                           │
-│   (AuthViewModel, AccountViewModel, TransferViewModel…) │
-└───────────────────┬─────────────────────────────────────┘
-│  calls
-┌───────────────────▼─────────────────────────────────────┐
-│                    SERVICE                              │
-│   (DatabaseManager, SettingsManager)                    │
-└─────────────────────────────────────────────────────────┘
+<img width="610" height="310" alt="image" src="https://github.com/user-attachments/assets/15c94d89-64c3-46ce-b477-01ca278f8574" />
 
 ---
 
