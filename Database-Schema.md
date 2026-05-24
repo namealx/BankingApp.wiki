@@ -5,9 +5,7 @@
 ---
 
 ## Физическая ER-модель БД
-![Physical ERD](https://raw.githubusercontent.com/namealx/BankingApp/main/assets/diagrams/physical_db_model.png)
-
----
+<img width="406" height="356" alt="image" src="https://github.com/user-attachments/assets/5d2bde71-8918-4f1e-af99-fd49e6f7e47d" />
 
 ## DDL Скрипты создания таблиц
 
