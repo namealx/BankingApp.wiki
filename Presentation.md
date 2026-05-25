@@ -3,7 +3,7 @@
 ## Ссылка на презентацию проекта
 
 📊**[BankingApp — Презентация проекта на Google Слайдах](https://docs.google.com/presentation/d/11fp0jqsbaICPKjfJIcSexW-QYtsbckFoRE92kREtRPE/edit?slide=id.p1#slide=id.p1)**
-*(Замените идентификатор в ссылке на реальный URL вашей командной презентации перед демонстрацией).*
+
 
 ---
 
